@@ -1,4 +1,9 @@
 import streamlit as st
+from database import create_tables
+from auth import create_default_admin
+
+create_tables()
+create_default_admin()
 
 # Session State Initialization
 
